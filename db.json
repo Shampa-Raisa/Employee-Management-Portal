@@ -1,0 +1,28 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "department": "Finance",
+      "role": "Developer",
+      "address": "123 Main St",
+      "skills": [
+        "Angular",
+        "Node.js"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "department": "HR",
+      "role": "Manager",
+      "address": "456 Oak St",
+      "skills": [
+        "Recruitment",
+        "Communication"
+      ]
+    }
+  ]
+}

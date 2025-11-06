@@ -1,0 +1,59 @@
+/* Card style */
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 20px;
+}
+
+/* Card header */
+.card-header {
+  background-color: #80aae9; /* Bootstrap primary blue */
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Card body */
+.card-body {
+  padding: 20px;
+}
+
+/* Table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th, .table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+/* Table header color */
+.table thead th { 
+  background-color: #a775f1; /* purple */
+  color: white;
+}
+
+/* Button style */
+button {
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+/* Action buttons */
+button.view { background-color: #0dcaf0; color: white; }
+button.edit { background-color: #ffc107; color: white; }
+button.delete { background-color: #dc3545; color: white; }
